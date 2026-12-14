@@ -1,0 +1,1 @@
+# amd-dual-core-optimizer-windows-utility
